@@ -1,16 +1,63 @@
-# keyboard_numeric
+<div align="center">
 
-A new Flutter project.
+# 🔒 Keyboard Numeric PIN Entry
 
-## Getting Started
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
+[![BLoC](https://img.shields.io/badge/BLoC-State%20Management-blueviolet?style=for-the-badge)](#)
 
-This project is a starting point for a Flutter application.
+*A clean, production-ready custom PIN entry screen for Flutter applications.*
 
-A few resources to get you started if this is your first Flutter project:
+<br>
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+<img src="assets/keyboard.png" width="300" alt="PIN Entry Preview">
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+</div>
+
+---
+
+## ✨ Features
+
+- **🎨 Premium UI Design**: Soft shadows, rounded corners, and a light-themed minimalist aesthetic.
+- **⚡ Reactive State Management**: Built on top of the powerful `flutter_bloc` ecosystem using the Cubit pattern.
+- **🧱 Native Layouts**: Zero reliance on third-party grid packages; built completely from standard Flutter widgets.
+- **📱 Responsive & Accessible**: Ample touch targets (>48dp) and readable typography ensure a smooth user experience.
+
+---
+
+## 🛠️ Architecture
+
+The codebase is modularly structured into dedicated files for readability and maintainability:
+
+- 📂 **`lib/`**
+  - 📂 **`cubit/`**
+    - 📄 `pin_state.dart` — *Contains the explicit states (Initial, Added, Deleted).*
+    - 📄 `pin_cubit.dart` — *Manages the logic and state transitions.*
+  - 📂 **`ui/`**
+    - 📄 `pin_entry_screen.dart` — *The beautifully crafted UI for the numeric keypad.*
+  - 📄 `main.dart` — *Application entry point and Theme configuration.*
+
+---
+
+## 🚀 Getting Started
+
+1. **Clone the repository**:
+   ```bash
+   git clone <repository_url>
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   flutter pub get
+   ```
+
+3. **Run the app**:
+   ```bash
+   flutter run
+   ```
+
+---
+
+<div align="center">
+  <sub>Built with 🩵 using Flutter.</sub>
+</div>
