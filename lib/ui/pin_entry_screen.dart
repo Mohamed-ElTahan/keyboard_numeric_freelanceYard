@@ -10,72 +10,85 @@ class PinEntryScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
-        child: Column(
-          children: [
-            const SizedBox(height: 80),
-            // Header Section
-            Text(
-              'ENTER YOUR PIN',
-              style: TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.bold,
-                color: Colors.grey.shade800,
-                letterSpacing: 1.2,
-              ),
-            ),
-            const SizedBox(height: 32),
-
-            // PIN Indicators Section
-            BlocBuilder<PinCubit, PinState>(
-              builder: (context, state) {
-                return Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: List.generate(4, (index) {
-                    final isFilled = index < state.pin.length;
-                    return Container(
-                      margin: const EdgeInsets.symmetric(horizontal: 12),
-                      width: 20,
-                      height: 20,
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        border: Border.all(
-                          color: isFilled
-                              ? Colors.grey.shade800
-                              : Colors.grey.shade400,
-                          width: 1.5,
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            return SingleChildScrollView(
+              child: ConstrainedBox(
+                constraints: BoxConstraints(minHeight: constraints.maxHeight),
+                child: IntrinsicHeight(
+                  child: Column(
+                    children: [
+                      const SizedBox(height: 80),
+                      // Header Section
+                      Text(
+                        'ENTER YOUR PIN',
+                        style: TextStyle(
+                          fontSize: 18,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.grey.shade800,
+                          letterSpacing: 1.2,
                         ),
-                        color: isFilled
-                            ? Colors.grey.shade800
-                            : Colors.transparent,
                       ),
-                    );
-                  }),
-                );
-              },
-            ),
+                      const SizedBox(height: 32),
 
-            const Spacer(),
+                      // PIN Indicators Section
+                      BlocBuilder<PinCubit, PinState>(
+                        builder: (context, state) {
+                          return Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: List.generate(4, (index) {
+                              final isFilled = index < state.pin.length;
+                              return Container(
+                                margin: const EdgeInsets.symmetric(
+                                  horizontal: 12,
+                                ),
+                                width: 20,
+                                height: 20,
+                                decoration: BoxDecoration(
+                                  shape: BoxShape.circle,
+                                  border: Border.all(
+                                    color: isFilled
+                                        ? Colors.grey.shade800
+                                        : Colors.grey.shade400,
+                                    width: 1.5,
+                                  ),
+                                  color: isFilled
+                                      ? Colors.grey.shade800
+                                      : Colors.transparent,
+                                ),
+                              );
+                            }),
+                          );
+                        },
+                      ),
 
-            // Numeric Keypad Section
-            Padding(
-              padding: const EdgeInsets.symmetric(
-                horizontal: 32.0,
-                vertical: 32.0,
+                      const Spacer(),
+
+                      // Numeric Keypad Section
+                      Padding(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 32.0,
+                          vertical: 32.0,
+                        ),
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            _buildRow(context, ['1', '2', '3']),
+                            const SizedBox(height: 16),
+                            _buildRow(context, ['4', '5', '6']),
+                            const SizedBox(height: 16),
+                            _buildRow(context, ['7', '8', '9']),
+                            const SizedBox(height: 16),
+                            _buildBottomRow(context),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
               ),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  _buildRow(context, ['1', '2', '3']),
-                  const SizedBox(height: 16),
-                  _buildRow(context, ['4', '5', '6']),
-                  const SizedBox(height: 16),
-                  _buildRow(context, ['7', '8', '9']),
-                  const SizedBox(height: 16),
-                  _buildBottomRow(context),
-                ],
-              ),
-            ),
-          ],
+            );
+          },
         ),
       ),
     );
