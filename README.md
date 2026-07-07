@@ -35,7 +35,7 @@ The codebase is modularly structured into dedicated files for readability and ma
   - 📄 `main.dart` — _Application entry point and Theme configuration._
 
   <div align="center">
-    <sub>Developed by Eng. Mohamed ElTaha</sub>
+    <sub>Developed by Eng. Mohamed ElTahan</sub>
   </div>
 
 ---
