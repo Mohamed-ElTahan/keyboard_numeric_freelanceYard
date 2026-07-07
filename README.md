@@ -6,16 +6,13 @@
 [![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
 [![BLoC](https://img.shields.io/badge/BLoC-State%20Management-blueviolet?style=for-the-badge)](#)
 
-*A clean, production-ready custom PIN entry screen for Flutter applications.*
+_A clean, production-ready custom PIN entry screen for Flutter applications._
 
 <br>
 
 <img src="assets/keyboard.png" width="300" alt="PIN Entry Preview">
 
 </div>
-
----
-
 ## ✨ Features
 
 - **🎨 Premium UI Design**: Soft shadows, rounded corners, and a light-themed minimalist aesthetic.
@@ -31,33 +28,14 @@ The codebase is modularly structured into dedicated files for readability and ma
 
 - 📂 **`lib/`**
   - 📂 **`cubit/`**
-    - 📄 `pin_state.dart` — *Contains the explicit states (Initial, Added, Deleted).*
-    - 📄 `pin_cubit.dart` — *Manages the logic and state transitions.*
+    - 📄 `pin_state.dart` — _Contains the explicit states (Initial, Added, Deleted)._
+    - 📄 `pin_cubit.dart` — _Manages the logic and state transitions._
   - 📂 **`ui/`**
-    - 📄 `pin_entry_screen.dart` — *The beautifully crafted UI for the numeric keypad.*
-  - 📄 `main.dart` — *Application entry point and Theme configuration.*
+    - 📄 `pin_entry_screen.dart` — _The beautifully crafted UI for the numeric keypad._
+  - 📄 `main.dart` — _Application entry point and Theme configuration._
+
+  <div align="center">
+    <sub>Developed by Eng. Mohamed ElTaha</sub>
+  </div>
 
 ---
-
-## 🚀 Getting Started
-
-1. **Clone the repository**:
-   ```bash
-   git clone <repository_url>
-   ```
-
-2. **Install dependencies**:
-   ```bash
-   flutter pub get
-   ```
-
-3. **Run the app**:
-   ```bash
-   flutter run
-   ```
-
----
-
-<div align="center">
-  <sub>Built with 🩵 using Flutter.</sub>
-</div>
